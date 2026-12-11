@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "MineSkin 4D",
+  "description": "3D Minecraft skin rigging, L1/L2/T/H/A1/A2 part-tag segmentation, 3-mode animation studio, and auto-detecting AI & MCP control studio.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
